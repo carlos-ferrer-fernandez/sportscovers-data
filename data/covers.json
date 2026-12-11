@@ -1019,213 +1019,213 @@
     "scrapedAt": "2025-12-21T22:29:18.224Z"
   },
   {
-    "id": "marca-2026-12-10",
+    "id": "marca-2026-12-11",
     "publisherId": "marca",
     "publisherName": "Marca",
     "country": "ES",
     "groupLabel": "Spain",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/es/marca/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/es/marca.750.jpg",
-    "scrapedAt": "2026-12-10T23:14:30.259Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/es/marca/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/es/marca.750.jpg",
+    "scrapedAt": "2026-12-11T22:11:02.363Z"
   },
   {
-    "id": "as-2026-12-10",
+    "id": "as-2026-12-11",
     "publisherId": "as",
     "publisherName": "AS",
     "country": "ES",
     "groupLabel": "Spain",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/es/as/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/es/as.750.jpg",
-    "scrapedAt": "2026-12-10T23:14:32.092Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/es/as/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/es/as.750.jpg",
+    "scrapedAt": "2026-12-11T22:11:04.851Z"
   },
   {
-    "id": "mundodeportivo-2026-12-10",
+    "id": "mundodeportivo-2026-12-11",
     "publisherId": "mundodeportivo",
     "publisherName": "Mundo Deportivo",
     "country": "ES",
     "groupLabel": "Spain",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/es/mundodeportivo/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/es/mundodeportivo.750.jpg",
-    "scrapedAt": "2026-12-10T23:14:33.782Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/es/mundodeportivo/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/es/mundodeportivo.750.jpg",
+    "scrapedAt": "2026-12-11T22:11:07.325Z"
   },
   {
-    "id": "sport-2026-12-10",
+    "id": "sport-2026-12-11",
     "publisherId": "sport",
     "publisherName": "Sport",
     "country": "ES",
     "groupLabel": "Spain",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/es/sport/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/es/sport.750.jpg",
-    "scrapedAt": "2026-12-10T23:14:34.743Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/es/sport/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/es/sport.750.jpg",
+    "scrapedAt": "2026-12-11T22:11:08.557Z"
   },
   {
-    "id": "lesportiu-2026-12-10",
+    "id": "lesportiu-2026-12-11",
     "publisherId": "lesportiu",
     "publisherName": "L'Esportiu",
     "country": "ES",
     "groupLabel": "Spain",
-    "date": "2026-12-10",
-    "error": "Cover not found for lesportiu (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:14:44.089Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for lesportiu (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:11:24.508Z"
   },
   {
-    "id": "superdeporte-2026-12-10",
+    "id": "superdeporte-2026-12-11",
     "publisherId": "superdeporte",
     "publisherName": "Super Deporte",
     "country": "ES",
     "groupLabel": "Spain",
-    "date": "2026-12-10",
-    "error": "Cover not found for superdeporte (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:14:53.176Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for superdeporte (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:11:33.566Z"
   },
   {
-    "id": "estadiodeportivo-2026-12-10",
+    "id": "estadiodeportivo-2026-12-11",
     "publisherId": "estadiodeportivo",
     "publisherName": "Estadio Deportivo",
     "country": "ES",
     "groupLabel": "Spain",
-    "date": "2026-12-10",
-    "error": "Cover not found for estadiodeportivo (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:15:04.951Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for estadiodeportivo (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:11:42.364Z"
   },
   {
-    "id": "spherasports-2026-12-10",
+    "id": "spherasports-2026-12-11",
     "publisherId": "spherasports",
     "publisherName": "Sphera Sports",
     "country": "ES",
     "groupLabel": "Spain",
-    "date": "2026-12-10",
-    "error": "Cover not found for spherasports (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:15:13.578Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for spherasports (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:11:51.329Z"
   },
   {
-    "id": "lequipe-2026-12-10",
+    "id": "lequipe-2026-12-11",
     "publisherId": "lequipe",
     "publisherName": "L'Équipe",
     "country": "FR",
     "groupLabel": "France",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/fr/lequipe/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/fr/l_equip.750.jpg",
-    "scrapedAt": "2026-12-10T23:15:16.674Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/fr/lequipe/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/fr/l_equip.750.jpg",
+    "scrapedAt": "2026-12-11T22:11:53.587Z"
   },
   {
-    "id": "corriere-2026-12-10",
+    "id": "corriere-2026-12-11",
     "publisherId": "corriere",
     "publisherName": "Corriere dello Sport",
     "country": "IT",
     "groupLabel": "Italy",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/it/corriere/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/it/corriere_sport.750.jpg",
-    "scrapedAt": "2026-12-10T23:15:18.520Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/it/corriere/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/it/corriere_sport.750.jpg",
+    "scrapedAt": "2026-12-11T22:11:55.884Z"
   },
   {
-    "id": "tuttosport-2026-12-10",
+    "id": "tuttosport-2026-12-11",
     "publisherId": "tuttosport",
     "publisherName": "Tuttosport",
     "country": "IT",
     "groupLabel": "Italy",
-    "date": "2026-12-10",
-    "error": "Cover not found for tuttosport (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:15:26.472Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for tuttosport (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:12:04.128Z"
   },
   {
-    "id": "gazzetta-2026-12-10",
+    "id": "gazzetta-2026-12-11",
     "publisherId": "gazzetta",
     "publisherName": "La Gazzetta dello Sport",
     "country": "IT",
     "groupLabel": "Italy",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/it/gazzetta/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/it/gazzetta_sport.750.jpg",
-    "scrapedAt": "2026-12-10T23:15:30.297Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/it/gazzetta/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/it/gazzetta_sport.750.jpg",
+    "scrapedAt": "2026-12-11T22:12:09.158Z"
   },
   {
-    "id": "dailystar-2026-12-10",
+    "id": "dailystar-2026-12-11",
     "publisherId": "dailystar",
     "publisherName": "Daily Star Sport (Back Page)",
     "country": "UK",
     "groupLabel": "UK Back Pages",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/uk/dailystar/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/uk/daily_star.750.jpg",
-    "scrapedAt": "2026-12-10T23:15:32.702Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/uk/dailystar/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/uk/daily_star.750.jpg",
+    "scrapedAt": "2026-12-11T22:12:12.248Z"
   },
   {
-    "id": "star-sport-2026-12-10",
+    "id": "star-sport-2026-12-11",
     "publisherId": "star-sport",
     "publisherName": "Star Sport (Alias of Daily Star Sport)",
     "country": "UK",
     "groupLabel": "UK Back Pages",
-    "date": "2026-12-10",
-    "error": "Cover not found for star-sport (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:15:42.949Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for star-sport (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:12:23.076Z"
   },
   {
-    "id": "mirror-2026-12-10",
+    "id": "mirror-2026-12-11",
     "publisherId": "mirror",
     "publisherName": "Mirror Sport (Back Page)",
     "country": "UK",
     "groupLabel": "UK Back Pages",
-    "date": "2026-12-10",
-    "error": "Cover not found for mirror (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:15:53.083Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for mirror (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:12:34.701Z"
   },
   {
-    "id": "express-2026-12-10",
+    "id": "express-2026-12-11",
     "publisherId": "express",
     "publisherName": "Daily Express Sport (Back Page)",
     "country": "UK",
     "groupLabel": "UK Back Pages",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/uk/express/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/uk/daily_express.750.jpg",
-    "scrapedAt": "2026-12-10T23:15:56.064Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/uk/express/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/uk/daily_express.750.jpg",
+    "scrapedAt": "2026-12-11T22:12:38.581Z"
   },
   {
-    "id": "abola-2026-12-10",
+    "id": "abola-2026-12-11",
     "publisherId": "abola",
     "publisherName": "A Bola",
     "country": "PT",
     "groupLabel": "Portugal",
-    "date": "2026-12-10",
-    "imageMediumUrl": "./data/images/pt/abola/2026-12-10-medium.jpg",
-    "sourceUrl": "https://img.kiosko.net/2026/12/10/pt/a_bola.750.jpg",
-    "scrapedAt": "2026-12-10T23:15:58.688Z"
+    "date": "2026-12-11",
+    "imageMediumUrl": "./data/images/pt/abola/2026-12-11-medium.jpg",
+    "sourceUrl": "https://img.kiosko.net/2026/12/11/pt/a_bola.750.jpg",
+    "scrapedAt": "2026-12-11T22:12:42.085Z"
   },
   {
-    "id": "record-2026-12-10",
+    "id": "record-2026-12-11",
     "publisherId": "record",
     "publisherName": "Record",
     "country": "PT",
     "groupLabel": "Portugal",
-    "date": "2026-12-10",
-    "error": "Cover not found for record (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:16:05.369Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for record (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:12:48.802Z"
   },
   {
-    "id": "ojogo-2026-12-10",
+    "id": "ojogo-2026-12-11",
     "publisherId": "ojogo",
     "publisherName": "O Jogo",
     "country": "PT",
     "groupLabel": "Portugal",
-    "date": "2026-12-10",
-    "error": "Cover not found for ojogo (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:16:15.127Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for ojogo (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:13:00.762Z"
   },
   {
-    "id": "kicker-2026-12-10",
+    "id": "kicker-2026-12-11",
     "publisherId": "kicker",
     "publisherName": "kicker",
     "country": "DE",
     "groupLabel": "Germany",
-    "date": "2026-12-10",
-    "error": "Cover not found for kicker (2026-12-10)",
-    "scrapedAt": "2026-12-10T23:16:22.738Z"
+    "date": "2026-12-11",
+    "error": "Cover not found for kicker (2026-12-11)",
+    "scrapedAt": "2026-12-11T22:13:10.716Z"
   }
 ]
